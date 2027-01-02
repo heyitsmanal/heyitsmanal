@@ -1,8 +1,18 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg"><img width="100%" src="./assets/header-light.svg" alt="Manal, Full-Stack Software Engineer. The stack: AI software, front end, services, data and cloud infrastructure"></picture>
 
 <p>
-<a href="https://www.linkedin.com/in/manalabk/" title="LinkedIn"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-dark.svg"><img height="50" src="./assets/linkedin-light.svg" alt="LinkedIn"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/website-dark.svg"><img height="50" src="./assets/website-light.svg" alt="Portfolio, coming soon"></picture>
+  <a href="https://www.linkedin.com/in/manalabk/" title="LinkedIn">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-dark.svg">
+      <img height="50" src="./assets/linkedin-light.svg" alt="LinkedIn">
+    </picture>
+  </a>
+  <a href="https://heyitsmanal.github.io/" title="Portfolio">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/website-dark.svg">
+      <img height="50" src="./assets/website-light.svg" alt="Portfolio">
+    </picture>
+  </a>
 </p>
 
 <br>
